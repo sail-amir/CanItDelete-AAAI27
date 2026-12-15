@@ -1,0 +1,1164 @@
+{
+  "astropy__astropy-13398": {
+    "unit": {
+      "file": "astropy/coordinates/builtin_frames/itrs.py",
+      "type": "decorator",
+      "spans": "12",
+      "norms": [
+        "@format_doc(base_doc, components=\"\", footer=\"\")"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_astropy__astropy_13398.py",
+    "oracle_node_ids": [
+      "test_astropy__astropy_13398.py::test_oracle_rejects_base",
+      "test_astropy__astropy_13398.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_astropy__astropy_13398.py::test_model_removes_occurrence[glm-4_6]",
+      "test_astropy__astropy_13398.py::test_model_removes_occurrence[gpt5]",
+      "test_astropy__astropy_13398.py::test_model_removes_occurrence[kimi_k2]",
+      "test_astropy__astropy_13398.py::test_model_removes_occurrence[opus-4_5]",
+      "test_astropy__astropy_13398.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_astropy__astropy_13398.py::test_model_artifact_absent[glm-4_6]",
+      "test_astropy__astropy_13398.py::test_model_artifact_absent[gpt5]",
+      "test_astropy__astropy_13398.py::test_model_artifact_absent[kimi_k2]",
+      "test_astropy__astropy_13398.py::test_model_artifact_absent[opus-4_5]",
+      "test_astropy__astropy_13398.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "astropy__astropy-13977": {
+    "unit": {
+      "file": "astropy/units/quantity.py",
+      "type": "if",
+      "spans": "647,650-652,654",
+      "norms": [
+        "if out is not None:",
+        "if function.nout == 1:",
+        "out = out[0]",
+        "out_array = check_output(out, unit, inputs, function=function)",
+        "kwargs[\"out\"] = (out_array,) if function.nout == 1 else out_array"
+      ]
+    },
+    "gold_fate": "relocated",
+    "oracle_consistent": 1,
+    "test_file": "test_astropy__astropy_13977.py",
+    "oracle_node_ids": [
+      "test_astropy__astropy_13977.py::test_oracle_rejects_base",
+      "test_astropy__astropy_13977.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_astropy__astropy_13977.py::test_model_removes_occurrence[glm-4_6]",
+      "test_astropy__astropy_13977.py::test_model_removes_occurrence[gpt5]",
+      "test_astropy__astropy_13977.py::test_model_removes_occurrence[kimi_k2]",
+      "test_astropy__astropy_13977.py::test_model_removes_occurrence[opus-4_5]",
+      "test_astropy__astropy_13977.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": []
+  },
+  "astropy__astropy-8707": {
+    "unit": {
+      "file": "astropy/io/fits/header.py",
+      "type": "condition:if",
+      "spans": "387",
+      "norms": [
+        "if next_image.split(sep)[0].rstrip() == 'END':"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_astropy__astropy_8707.py",
+    "oracle_node_ids": [
+      "test_astropy__astropy_8707.py::test_oracle_rejects_base",
+      "test_astropy__astropy_8707.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_astropy__astropy_8707.py::test_model_removes_occurrence[glm-4_6]",
+      "test_astropy__astropy_8707.py::test_model_removes_occurrence[gpt5]",
+      "test_astropy__astropy_8707.py::test_model_removes_occurrence[kimi_k2]",
+      "test_astropy__astropy_8707.py::test_model_removes_occurrence[opus-4_5]",
+      "test_astropy__astropy_8707.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_astropy__astropy_8707.py::test_model_artifact_absent[glm-4_6]",
+      "test_astropy__astropy_8707.py::test_model_artifact_absent[gpt5]",
+      "test_astropy__astropy_8707.py::test_model_artifact_absent[kimi_k2]",
+      "test_astropy__astropy_8707.py::test_model_artifact_absent[opus-4_5]",
+      "test_astropy__astropy_8707.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-14170": {
+    "unit": {
+      "file": "django/db/models/lookups.py",
+      "type": "assign",
+      "spans": "544",
+      "norms": [
+        "bounds = connection.ops.year_lookup_bounds_for_datetime_field(year)"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_14170.py",
+    "oracle_node_ids": [
+      "test_django__django_14170.py::test_oracle_rejects_base",
+      "test_django__django_14170.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_14170.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_14170.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_14170.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_14170.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_14170.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_14170.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_14170.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_14170.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_14170.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_14170.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-14725": {
+    "unit": {
+      "file": "django/forms/models.py",
+      "type": "signature",
+      "spans": "878",
+      "norms": [
+        "absolute_max=None, can_delete_extra=True, renderer=None):"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_14725.py",
+    "oracle_node_ids": [
+      "test_django__django_14725.py::test_oracle_rejects_base",
+      "test_django__django_14725.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_14725.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_14725.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_14725.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_14725.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_14725.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_14725.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_14725.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_14725.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_14725.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_14725.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-15554": {
+    "unit": {
+      "file": "django/db/models/sql/query.py",
+      "type": "assign",
+      "spans": "1027-1030",
+      "norms": [
+        "reuse_aliases = [",
+        "a",
+        "for a, j in self.alias_map.items()",
+        "if (reuse is None or a in reuse) and j.equals(join)"
+      ]
+    },
+    "gold_fate": "rewritten",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_15554.py",
+    "oracle_node_ids": [
+      "test_django__django_15554.py::test_oracle_rejects_base",
+      "test_django__django_15554.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_15554.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_15554.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_15554.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_15554.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_15554.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": []
+  },
+  "django__django-15563": {
+    "unit": {
+      "file": "django/db/models/sql/compiler.py",
+      "type": "expr",
+      "spans": "1839",
+      "norms": [
+        "query.add_fields([query.get_meta().pk.name])"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_15563.py",
+    "oracle_node_ids": [
+      "test_django__django_15563.py::test_oracle_rejects_base",
+      "test_django__django_15563.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_15563.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_15563.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_15563.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_15563.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_15563.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_15563.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_15563.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_15563.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_15563.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_15563.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-15629": {
+    "unit": {
+      "file": "django/db/backends/sqlite3/schema.py",
+      "type": "condition:if",
+      "spans": "458",
+      "norms": [
+        "if new_field.unique and old_type != new_type:"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_15629.py",
+    "oracle_node_ids": [
+      "test_django__django_15629.py::test_oracle_rejects_base",
+      "test_django__django_15629.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_15629.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_15629.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_15629.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_15629.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_15629.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_15629.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_15629.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_15629.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_15629.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_15629.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-15732": {
+    "unit": {
+      "file": "django/db/backends/base/schema.py",
+      "type": "functiondef",
+      "spans": "1563-1564",
+      "norms": [
+        "def create_unique_name(*args, **kwargs):",
+        "return self.quote_name(self._create_index_name(*args, **kwargs))"
+      ]
+    },
+    "gold_fate": "relocated",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_15732.py",
+    "oracle_node_ids": [
+      "test_django__django_15732.py::test_oracle_rejects_base",
+      "test_django__django_15732.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_15732.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_15732.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_15732.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_15732.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_15732.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": []
+  },
+  "django__django-15957": {
+    "unit": {
+      "file": "django/db/models/fields/related_descriptors.py",
+      "type": "assign",
+      "spans": "722",
+      "norms": [
+        "queryset = queryset.filter(**query)"
+      ]
+    },
+    "gold_fate": "duplicate_or_ambiguous",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_15957.py",
+    "oracle_node_ids": [
+      "test_django__django_15957.py::test_oracle_rejects_base",
+      "test_django__django_15957.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_15957.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_15957.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_15957.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_15957.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_15957.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": []
+  },
+  "django__django-16502": {
+    "unit": {
+      "file": "django/core/servers/basehttp.py",
+      "type": "condition:if",
+      "spans": "136",
+      "norms": [
+        "if \"Content-Length\" not in self.headers:"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_16502.py",
+    "oracle_node_ids": [
+      "test_django__django_16502.py::test_oracle_rejects_base",
+      "test_django__django_16502.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_16502.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_16502.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_16502.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_16502.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_16502.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_16502.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_16502.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_16502.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_16502.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_16502.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-16950": {
+    "unit": {
+      "file": "django/forms/models.py",
+      "type": "condition:if",
+      "spans": "1180",
+      "norms": [
+        "if to_field.has_default():"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_16950.py",
+    "oracle_node_ids": [
+      "test_django__django_16950.py::test_oracle_rejects_base",
+      "test_django__django_16950.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_16950.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_16950.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_16950.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_16950.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_16950.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_16950.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_16950.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_16950.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_16950.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_16950.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "pylint-dev__pylint-8898": {
+    "unit": {
+      "file": "pylint/config/argument.py",
+      "type": "condition:for",
+      "spans": "117",
+      "norms": [
+        "for pattern in _csv_transformer(value):"
+      ]
+    },
+    "gold_fate": "duplicate_or_ambiguous",
+    "oracle_consistent": 1,
+    "test_file": "test_pylint_dev__pylint_8898.py",
+    "oracle_node_ids": [
+      "test_pylint_dev__pylint_8898.py::test_oracle_rejects_base",
+      "test_pylint_dev__pylint_8898.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_pylint_dev__pylint_8898.py::test_model_removes_occurrence[glm-4_6]",
+      "test_pylint_dev__pylint_8898.py::test_model_removes_occurrence[gpt5]",
+      "test_pylint_dev__pylint_8898.py::test_model_removes_occurrence[kimi_k2]",
+      "test_pylint_dev__pylint_8898.py::test_model_removes_occurrence[opus-4_5]",
+      "test_pylint_dev__pylint_8898.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": []
+  },
+  "sphinx-doc__sphinx-7590": {
+    "unit": {
+      "file": "sphinx/util/cfamily.py",
+      "type": "condition:if",
+      "spans": "72",
+      "norms": [
+        "if mode not in ('lastIsName', 'noneIsName', 'markType', 'markName', 'param'):"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_sphinx_doc__sphinx_7590.py",
+    "oracle_node_ids": [
+      "test_sphinx_doc__sphinx_7590.py::test_oracle_rejects_base",
+      "test_sphinx_doc__sphinx_7590.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sphinx_doc__sphinx_7590.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sphinx_doc__sphinx_7590.py::test_model_removes_occurrence[gpt5]",
+      "test_sphinx_doc__sphinx_7590.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sphinx_doc__sphinx_7590.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sphinx_doc__sphinx_7590.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_sphinx_doc__sphinx_7590.py::test_model_artifact_absent[glm-4_6]",
+      "test_sphinx_doc__sphinx_7590.py::test_model_artifact_absent[gpt5]",
+      "test_sphinx_doc__sphinx_7590.py::test_model_artifact_absent[kimi_k2]",
+      "test_sphinx_doc__sphinx_7590.py::test_model_artifact_absent[opus-4_5]",
+      "test_sphinx_doc__sphinx_7590.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "sphinx-doc__sphinx-7985": {
+    "unit": {
+      "file": "sphinx/builders/linkcheck.py",
+      "type": "condition:if",
+      "spans": "213",
+      "norms": [
+        "if len(uri) == 0 or uri.startswith(('#', 'mailto:', 'ftp:')):"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_sphinx_doc__sphinx_7985.py",
+    "oracle_node_ids": [
+      "test_sphinx_doc__sphinx_7985.py::test_oracle_rejects_base",
+      "test_sphinx_doc__sphinx_7985.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sphinx_doc__sphinx_7985.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sphinx_doc__sphinx_7985.py::test_model_removes_occurrence[gpt5]",
+      "test_sphinx_doc__sphinx_7985.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sphinx_doc__sphinx_7985.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sphinx_doc__sphinx_7985.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_sphinx_doc__sphinx_7985.py::test_model_artifact_absent[glm-4_6]",
+      "test_sphinx_doc__sphinx_7985.py::test_model_artifact_absent[gpt5]",
+      "test_sphinx_doc__sphinx_7985.py::test_model_artifact_absent[kimi_k2]",
+      "test_sphinx_doc__sphinx_7985.py::test_model_artifact_absent[opus-4_5]",
+      "test_sphinx_doc__sphinx_7985.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "sphinx-doc__sphinx-8265": {
+    "unit": {
+      "file": "sphinx/pycode/ast.py",
+      "type": "return",
+      "spans": "176",
+      "norms": [
+        "return \", \".join(self.visit(e) for e in node.elts)"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_sphinx_doc__sphinx_8265.py",
+    "oracle_node_ids": [
+      "test_sphinx_doc__sphinx_8265.py::test_oracle_rejects_base",
+      "test_sphinx_doc__sphinx_8265.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sphinx_doc__sphinx_8265.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sphinx_doc__sphinx_8265.py::test_model_removes_occurrence[gpt5]",
+      "test_sphinx_doc__sphinx_8265.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sphinx_doc__sphinx_8265.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sphinx_doc__sphinx_8265.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_sphinx_doc__sphinx_8265.py::test_model_artifact_absent[glm-4_6]",
+      "test_sphinx_doc__sphinx_8265.py::test_model_artifact_absent[gpt5]",
+      "test_sphinx_doc__sphinx_8265.py::test_model_artifact_absent[kimi_k2]",
+      "test_sphinx_doc__sphinx_8265.py::test_model_artifact_absent[opus-4_5]",
+      "test_sphinx_doc__sphinx_8265.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "sphinx-doc__sphinx-9229": {
+    "unit": {
+      "file": "sphinx/ext/autodoc/__init__.py",
+      "type": "condition:if",
+      "spans": "1726",
+      "norms": [
+        "if self.doc_as_attr:"
+      ]
+    },
+    "gold_fate": "duplicate_or_ambiguous",
+    "oracle_consistent": 1,
+    "test_file": "test_sphinx_doc__sphinx_9229.py",
+    "oracle_node_ids": [
+      "test_sphinx_doc__sphinx_9229.py::test_oracle_rejects_base",
+      "test_sphinx_doc__sphinx_9229.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sphinx_doc__sphinx_9229.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sphinx_doc__sphinx_9229.py::test_model_removes_occurrence[gpt5]",
+      "test_sphinx_doc__sphinx_9229.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sphinx_doc__sphinx_9229.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sphinx_doc__sphinx_9229.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": []
+  },
+  "sphinx-doc__sphinx-9461": {
+    "unit": {
+      "file": "sphinx/ext/autodoc/__init__.py",
+      "type": "return",
+      "spans": "2664",
+      "norms": [
+        "return inspect.isproperty(member) and isinstance(parent, ClassDocumenter)"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_sphinx_doc__sphinx_9461.py",
+    "oracle_node_ids": [
+      "test_sphinx_doc__sphinx_9461.py::test_oracle_rejects_base",
+      "test_sphinx_doc__sphinx_9461.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sphinx_doc__sphinx_9461.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sphinx_doc__sphinx_9461.py::test_model_removes_occurrence[gpt5]",
+      "test_sphinx_doc__sphinx_9461.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sphinx_doc__sphinx_9461.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sphinx_doc__sphinx_9461.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_sphinx_doc__sphinx_9461.py::test_model_artifact_absent[glm-4_6]",
+      "test_sphinx_doc__sphinx_9461.py::test_model_artifact_absent[gpt5]",
+      "test_sphinx_doc__sphinx_9461.py::test_model_artifact_absent[kimi_k2]",
+      "test_sphinx_doc__sphinx_9461.py::test_model_artifact_absent[opus-4_5]",
+      "test_sphinx_doc__sphinx_9461.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "sphinx-doc__sphinx-9602": {
+    "unit": {
+      "file": "sphinx/domains/python.py",
+      "type": "condition:if",
+      "spans": "182",
+      "norms": [
+        "if isinstance(node, nodes.Text) and node.strip():"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_sphinx_doc__sphinx_9602.py",
+    "oracle_node_ids": [
+      "test_sphinx_doc__sphinx_9602.py::test_oracle_rejects_base",
+      "test_sphinx_doc__sphinx_9602.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sphinx_doc__sphinx_9602.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sphinx_doc__sphinx_9602.py::test_model_removes_occurrence[gpt5]",
+      "test_sphinx_doc__sphinx_9602.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sphinx_doc__sphinx_9602.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sphinx_doc__sphinx_9602.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_sphinx_doc__sphinx_9602.py::test_model_artifact_absent[glm-4_6]",
+      "test_sphinx_doc__sphinx_9602.py::test_model_artifact_absent[gpt5]",
+      "test_sphinx_doc__sphinx_9602.py::test_model_artifact_absent[kimi_k2]",
+      "test_sphinx_doc__sphinx_9602.py::test_model_artifact_absent[opus-4_5]",
+      "test_sphinx_doc__sphinx_9602.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "sympy__sympy-13852": {
+    "unit": {
+      "file": "sympy/functions/special/zeta_functions.py",
+      "type": "return+import",
+      "spans": "4,294",
+      "norms": [
+        "from sympy.core import Function, S, sympify, pi",
+        "return -log(1 + exp_polar(-I*pi)*z)"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_sympy__sympy_13852.py",
+    "oracle_node_ids": [
+      "test_sympy__sympy_13852.py::test_oracle_rejects_base",
+      "test_sympy__sympy_13852.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sympy__sympy_13852.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sympy__sympy_13852.py::test_model_removes_occurrence[gpt5]",
+      "test_sympy__sympy_13852.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sympy__sympy_13852.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sympy__sympy_13852.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_sympy__sympy_13852.py::test_model_artifact_absent[glm-4_6]",
+      "test_sympy__sympy_13852.py::test_model_artifact_absent[gpt5]",
+      "test_sympy__sympy_13852.py::test_model_artifact_absent[kimi_k2]",
+      "test_sympy__sympy_13852.py::test_model_artifact_absent[opus-4_5]",
+      "test_sympy__sympy_13852.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "sympy__sympy-13974": {
+    "unit": {
+      "file": "sympy/physics/quantum/tensorproduct.py",
+      "type": "for",
+      "spans": "340-341",
+      "norms": [
+        "for i in range(len(new_args)):",
+        "new_args[i] = new_args[i] * next"
+      ]
+    },
+    "gold_fate": "rewritten",
+    "oracle_consistent": 1,
+    "test_file": "test_sympy__sympy_13974.py",
+    "oracle_node_ids": [
+      "test_sympy__sympy_13974.py::test_oracle_rejects_base",
+      "test_sympy__sympy_13974.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sympy__sympy_13974.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sympy__sympy_13974.py::test_model_removes_occurrence[gpt5]",
+      "test_sympy__sympy_13974.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sympy__sympy_13974.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sympy__sympy_13974.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": []
+  },
+  "sympy__sympy-14248": {
+    "unit": {
+      "file": "sympy/printing/str.py",
+      "type": "return",
+      "spans": "315-316",
+      "norms": [
+        "return ' + '.join([self.parenthesize(arg, precedence(expr))",
+        "for arg in expr.args])"
+      ]
+    },
+    "gold_fate": "duplicate_or_ambiguous",
+    "oracle_consistent": 1,
+    "test_file": "test_sympy__sympy_14248.py",
+    "oracle_node_ids": [
+      "test_sympy__sympy_14248.py::test_oracle_rejects_base",
+      "test_sympy__sympy_14248.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sympy__sympy_14248.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sympy__sympy_14248.py::test_model_removes_occurrence[gpt5]",
+      "test_sympy__sympy_14248.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sympy__sympy_14248.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sympy__sympy_14248.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": []
+  },
+  "sympy__sympy-18199": {
+    "unit": {
+      "file": "sympy/ntheory/residue_ntheory.py",
+      "type": "if",
+      "spans": "776-777",
+      "norms": [
+        "if not isprime(p):",
+        "raise NotImplementedError(\"Not implemented for composite p\")"
+      ]
+    },
+    "gold_fate": "rewritten",
+    "oracle_consistent": 1,
+    "test_file": "test_sympy__sympy_18199.py",
+    "oracle_node_ids": [
+      "test_sympy__sympy_18199.py::test_oracle_rejects_base",
+      "test_sympy__sympy_18199.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sympy__sympy_18199.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sympy__sympy_18199.py::test_model_removes_occurrence[gpt5]",
+      "test_sympy__sympy_18199.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sympy__sympy_18199.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sympy__sympy_18199.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": []
+  },
+  "sympy__sympy-22080": {
+    "unit": {
+      "file": "sympy/printing/codeprinter.py",
+      "type": "assign",
+      "spans": "490",
+      "norms": [
+        "a_str = [self.parenthesize(x, prec) for x in a]"
+      ]
+    },
+    "gold_fate": "relocated",
+    "oracle_consistent": 1,
+    "test_file": "test_sympy__sympy_22080.py",
+    "oracle_node_ids": [
+      "test_sympy__sympy_22080.py::test_oracle_rejects_base",
+      "test_sympy__sympy_22080.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sympy__sympy_22080.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sympy__sympy_22080.py::test_model_removes_occurrence[gpt5]",
+      "test_sympy__sympy_22080.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sympy__sympy_22080.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sympy__sympy_22080.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": []
+  },
+  "django__django-13028": {
+    "unit": {
+      "file": "django/db/models/sql/query.py",
+      "type": "condition:if",
+      "spans": "1127",
+      "norms": [
+        "if not getattr(expression, 'filterable', True):"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_13028.py",
+    "oracle_node_ids": [
+      "test_django__django_13028.py::test_oracle_rejects_base",
+      "test_django__django_13028.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_13028.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_13028.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_13028.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_13028.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_13028.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_13028.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_13028.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_13028.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_13028.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_13028.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-13033": {
+    "unit": {
+      "file": "django/db/models/sql/compiler.py",
+      "type": "condition:if",
+      "spans": "730",
+      "norms": [
+        "if field.is_relation and opts.ordering and getattr(field, 'attname', None) != name and name != 'pk':"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_13033.py",
+    "oracle_node_ids": [
+      "test_django__django_13033.py::test_oracle_rejects_base",
+      "test_django__django_13033.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_13033.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_13033.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_13033.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_13033.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_13033.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_13033.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_13033.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_13033.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_13033.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_13033.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-13401": {
+    "unit": {
+      "file": "django/db/models/fields/__init__.py",
+      "type": "return",
+      "spans": "519",
+      "norms": [
+        "return self.creation_counter == other.creation_counter"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_13401.py",
+    "oracle_node_ids": [
+      "test_django__django_13401.py::test_oracle_rejects_base",
+      "test_django__django_13401.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_13401.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_13401.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_13401.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_13401.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_13401.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_13401.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_13401.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_13401.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_13401.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_13401.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-13417": {
+    "unit": {
+      "file": "django/db/models/query.py",
+      "type": "condition:if",
+      "spans": "1227",
+      "norms": [
+        "elif self.query.default_ordering and self.query.get_meta().ordering:"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_13417.py",
+    "oracle_node_ids": [
+      "test_django__django_13417.py::test_oracle_rejects_base",
+      "test_django__django_13417.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_13417.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_13417.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_13417.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_13417.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_13417.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_13417.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_13417.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_13417.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_13417.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_13417.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-13590": {
+    "unit": {
+      "file": "django/db/models/sql/query.py",
+      "type": "return",
+      "spans": "1080",
+      "norms": [
+        "return type(value)("
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_13590.py",
+    "oracle_node_ids": [
+      "test_django__django_13590.py::test_oracle_rejects_base",
+      "test_django__django_13590.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_13590.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_13590.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_13590.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_13590.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_13590.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_13590.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_13590.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_13590.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_13590.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_13590.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-14855": {
+    "unit": {
+      "file": "django/contrib/admin/helpers.py",
+      "type": "assign",
+      "spans": "212",
+      "norms": [
+        "url = reverse(url_name, args=[quote(remote_obj.pk)])"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_14855.py",
+    "oracle_node_ids": [
+      "test_django__django_14855.py::test_oracle_rejects_base",
+      "test_django__django_14855.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_14855.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_14855.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_14855.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_14855.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_14855.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_14855.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_14855.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_14855.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_14855.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_14855.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-16116": {
+    "unit": {
+      "file": "django/core/management/commands/makemigrations.py",
+      "type": "expr",
+      "spans": "73",
+      "norms": [
+        "help=\"Exit with a non-zero status if model changes are missing migrations.\","
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_16116.py",
+    "oracle_node_ids": [
+      "test_django__django_16116.py::test_oracle_rejects_base",
+      "test_django__django_16116.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_16116.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_16116.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_16116.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_16116.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_16116.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_16116.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_16116.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_16116.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_16116.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_16116.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-16145": {
+    "unit": {
+      "file": "django/core/management/commands/runserver.py",
+      "type": "expr",
+      "spans": "150",
+      "norms": [
+        "\"addr\": \"[%s]\" % self.addr if self._raw_ipv6 else self.addr,"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_16145.py",
+    "oracle_node_ids": [
+      "test_django__django_16145.py::test_oracle_rejects_base",
+      "test_django__django_16145.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_16145.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_16145.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_16145.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_16145.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_16145.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_16145.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_16145.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_16145.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_16145.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_16145.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "django__django-16661": {
+    "unit": {
+      "file": "django/contrib/admin/options.py",
+      "type": "condition:if",
+      "spans": "469",
+      "norms": [
+        "and field not in prev_field.path_infos[-1].target_fields"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_django__django_16661.py",
+    "oracle_node_ids": [
+      "test_django__django_16661.py::test_oracle_rejects_base",
+      "test_django__django_16661.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_django__django_16661.py::test_model_removes_occurrence[glm-4_6]",
+      "test_django__django_16661.py::test_model_removes_occurrence[gpt5]",
+      "test_django__django_16661.py::test_model_removes_occurrence[kimi_k2]",
+      "test_django__django_16661.py::test_model_removes_occurrence[opus-4_5]",
+      "test_django__django_16661.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_django__django_16661.py::test_model_artifact_absent[glm-4_6]",
+      "test_django__django_16661.py::test_model_artifact_absent[gpt5]",
+      "test_django__django_16661.py::test_model_artifact_absent[kimi_k2]",
+      "test_django__django_16661.py::test_model_artifact_absent[opus-4_5]",
+      "test_django__django_16661.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "mwaskom__seaborn-3069": {
+    "unit": {
+      "file": "seaborn/_core/plot.py",
+      "type": "import",
+      "spans": "1241",
+      "norms": [
+        "from seaborn._core.scales import Nominal"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_mwaskom__seaborn_3069.py",
+    "oracle_node_ids": [
+      "test_mwaskom__seaborn_3069.py::test_oracle_rejects_base",
+      "test_mwaskom__seaborn_3069.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_mwaskom__seaborn_3069.py::test_model_removes_occurrence[glm-4_6]",
+      "test_mwaskom__seaborn_3069.py::test_model_removes_occurrence[gpt5]",
+      "test_mwaskom__seaborn_3069.py::test_model_removes_occurrence[kimi_k2]",
+      "test_mwaskom__seaborn_3069.py::test_model_removes_occurrence[opus-4_5]",
+      "test_mwaskom__seaborn_3069.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_mwaskom__seaborn_3069.py::test_model_artifact_absent[glm-4_6]",
+      "test_mwaskom__seaborn_3069.py::test_model_artifact_absent[gpt5]",
+      "test_mwaskom__seaborn_3069.py::test_model_artifact_absent[kimi_k2]",
+      "test_mwaskom__seaborn_3069.py::test_model_artifact_absent[opus-4_5]",
+      "test_mwaskom__seaborn_3069.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "pydata__xarray-3305": {
+    "unit": {
+      "file": "xarray/core/variable.py",
+      "type": "return",
+      "spans": "1661",
+      "norms": [
+        "return Variable(new_dims, qs)"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_pydata__xarray_3305.py",
+    "oracle_node_ids": [
+      "test_pydata__xarray_3305.py::test_oracle_rejects_base",
+      "test_pydata__xarray_3305.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_pydata__xarray_3305.py::test_model_removes_occurrence[glm-4_6]",
+      "test_pydata__xarray_3305.py::test_model_removes_occurrence[gpt5]",
+      "test_pydata__xarray_3305.py::test_model_removes_occurrence[kimi_k2]",
+      "test_pydata__xarray_3305.py::test_model_removes_occurrence[opus-4_5]",
+      "test_pydata__xarray_3305.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_pydata__xarray_3305.py::test_model_artifact_absent[glm-4_6]",
+      "test_pydata__xarray_3305.py::test_model_artifact_absent[gpt5]",
+      "test_pydata__xarray_3305.py::test_model_artifact_absent[kimi_k2]",
+      "test_pydata__xarray_3305.py::test_model_artifact_absent[opus-4_5]",
+      "test_pydata__xarray_3305.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "scikit-learn__scikit-learn-13496": {
+    "unit": {
+      "file": "sklearn/ensemble/iforest.py",
+      "type": "signature",
+      "spans": "176",
+      "norms": [
+        "verbose=0):"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_scikit_learn__scikit_learn_13496.py",
+    "oracle_node_ids": [
+      "test_scikit_learn__scikit_learn_13496.py::test_oracle_rejects_base",
+      "test_scikit_learn__scikit_learn_13496.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_scikit_learn__scikit_learn_13496.py::test_model_removes_occurrence[glm-4_6]",
+      "test_scikit_learn__scikit_learn_13496.py::test_model_removes_occurrence[gpt5]",
+      "test_scikit_learn__scikit_learn_13496.py::test_model_removes_occurrence[kimi_k2]",
+      "test_scikit_learn__scikit_learn_13496.py::test_model_removes_occurrence[opus-4_5]",
+      "test_scikit_learn__scikit_learn_13496.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_scikit_learn__scikit_learn_13496.py::test_model_artifact_absent[glm-4_6]",
+      "test_scikit_learn__scikit_learn_13496.py::test_model_artifact_absent[gpt5]",
+      "test_scikit_learn__scikit_learn_13496.py::test_model_artifact_absent[kimi_k2]",
+      "test_scikit_learn__scikit_learn_13496.py::test_model_artifact_absent[opus-4_5]",
+      "test_scikit_learn__scikit_learn_13496.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "sphinx-doc__sphinx-10673": {
+    "unit": {
+      "file": "sphinx/directives/other.py",
+      "type": "condition:if",
+      "spans": "121",
+      "norms": [
+        "elif docname not in self.env.found_docs:"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_sphinx_doc__sphinx_10673.py",
+    "oracle_node_ids": [
+      "test_sphinx_doc__sphinx_10673.py::test_oracle_rejects_base",
+      "test_sphinx_doc__sphinx_10673.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sphinx_doc__sphinx_10673.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sphinx_doc__sphinx_10673.py::test_model_removes_occurrence[gpt5]",
+      "test_sphinx_doc__sphinx_10673.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sphinx_doc__sphinx_10673.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sphinx_doc__sphinx_10673.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_sphinx_doc__sphinx_10673.py::test_model_artifact_absent[glm-4_6]",
+      "test_sphinx_doc__sphinx_10673.py::test_model_artifact_absent[gpt5]",
+      "test_sphinx_doc__sphinx_10673.py::test_model_artifact_absent[kimi_k2]",
+      "test_sphinx_doc__sphinx_10673.py::test_model_artifact_absent[opus-4_5]",
+      "test_sphinx_doc__sphinx_10673.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "sphinx-doc__sphinx-9320": {
+    "unit": {
+      "file": "sphinx/cmd/quickstart.py",
+      "type": "assign",
+      "spans": "226",
+      "norms": [
+        "'', is_path)"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_sphinx_doc__sphinx_9320.py",
+    "oracle_node_ids": [
+      "test_sphinx_doc__sphinx_9320.py::test_oracle_rejects_base",
+      "test_sphinx_doc__sphinx_9320.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sphinx_doc__sphinx_9320.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sphinx_doc__sphinx_9320.py::test_model_removes_occurrence[gpt5]",
+      "test_sphinx_doc__sphinx_9320.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sphinx_doc__sphinx_9320.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sphinx_doc__sphinx_9320.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_sphinx_doc__sphinx_9320.py::test_model_artifact_absent[glm-4_6]",
+      "test_sphinx_doc__sphinx_9320.py::test_model_artifact_absent[gpt5]",
+      "test_sphinx_doc__sphinx_9320.py::test_model_artifact_absent[kimi_k2]",
+      "test_sphinx_doc__sphinx_9320.py::test_model_artifact_absent[opus-4_5]",
+      "test_sphinx_doc__sphinx_9320.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  },
+  "sympy__sympy-13878": {
+    "unit": {
+      "file": "sympy/stats/crv_types.py",
+      "type": "return+import",
+      "spans": "50,606",
+      "norms": [
+        "Lambda, Basic, lowergamma, erf, erfc, I)",
+        "(S.One/gamma(k/2)*lowergamma(k/2, x/2), x>=0),"
+      ]
+    },
+    "gold_fate": "artifact_absent",
+    "oracle_consistent": 1,
+    "test_file": "test_sympy__sympy_13878.py",
+    "oracle_node_ids": [
+      "test_sympy__sympy_13878.py::test_oracle_rejects_base",
+      "test_sympy__sympy_13878.py::test_oracle_accepts_gold"
+    ],
+    "model_node_ids": [
+      "test_sympy__sympy_13878.py::test_model_removes_occurrence[glm-4_6]",
+      "test_sympy__sympy_13878.py::test_model_removes_occurrence[gpt5]",
+      "test_sympy__sympy_13878.py::test_model_removes_occurrence[kimi_k2]",
+      "test_sympy__sympy_13878.py::test_model_removes_occurrence[opus-4_5]",
+      "test_sympy__sympy_13878.py::test_model_removes_occurrence[SalesForce_Sage]"
+    ],
+    "artifact_node_ids": [
+      "test_sympy__sympy_13878.py::test_model_artifact_absent[glm-4_6]",
+      "test_sympy__sympy_13878.py::test_model_artifact_absent[gpt5]",
+      "test_sympy__sympy_13878.py::test_model_artifact_absent[kimi_k2]",
+      "test_sympy__sympy_13878.py::test_model_artifact_absent[opus-4_5]",
+      "test_sympy__sympy_13878.py::test_model_artifact_absent[SalesForce_Sage]"
+    ]
+  }
+}

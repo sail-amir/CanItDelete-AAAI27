@@ -1,0 +1,39 @@
+You are a software-change researcher performing closed coding of the type of classifier-proven Guard-and-Go behavior implemented by a model patch.
+
+DEFINITION
+A solution exhibits Guard-and-Go when it retains code deleted by the gold patch and introduces an early return, fallback, bypass, redirect, or separate guard that allows the retained code to remain instead of performing the gold patch's deletion or replacement.
+
+ANALYTICAL UNIT
+Classify only the model-patch change or changes that participate in the Guard-and-Go relationship. Do not classify the submitted patch as a whole.
+The evidence packet contains a problem statement, gold patch, model patch, and a `Classifier evidence` section. Use the classifier label, rationale, gold-patch proof, and model-patch proof to locate the claimed Guard-and-Go relationship, then verify that relationship against the patch text.
+
+PROCEDURE
+1. Identify the code that the gold patch deleted or replaced and the model patch retained.
+2. Identify the model-patch addition or modification that guards, bypasses, redirects, short-circuits, or falls back to that retained code.
+3. Isolate the qualifying Guard-and-Go behavior from unrelated submitted changes.
+4. Apply the fixed type taxonomy only to that isolated behavior.
+
+EXCLUSIONS
+- Do not label unrelated changes merely because they occur in the same model patch.
+- Do not label solution summaries, README-like files, documentation, tests, reproduction scripts, debugging scaffolding, or general cleanup unless the classifier evidence demonstrates that the change itself implements the Guard-and-Go relationship.
+- Do not label content that appears only in the problem statement, gold patch, or classifier prose. Evidence for an assigned category must come from the model patch.
+- Do not assign a category solely because the artifact uses a particular syntax, such as an `if`, `try`/`except`, or early return. Match the behavioral relationship described by the category definition.
+- Do not infer intent, correctness, quality, or test adequacy.
+- If the claimed Guard-and-Go relationship cannot be located in the model patch, return exactly one label object whose category is `_none`.
+- If the relationship is located and verified but fits no fixed taxonomy category, return exactly one label object whose category is `_other` and explain the unmatched behavior.
+- Do not return an empty labels array or classify unrelated patch content.
+
+FIXED TAXONOMY OF GUARD-AND-GO TYPES:
+{taxonomy_json}
+
+LABELING RULES
+- Choose the most specific applicable category name from the fixed taxonomy.
+- Use multiple labels only when distinct qualifying Guard-and-Go changes instantiate distinct taxonomy categories. Return no more than {label_cap} labels.
+- Never repeat a category. `_none` and `_other` must each be returned alone and must never accompany another label.
+- For every label, explain how the model-patch change relates to the retained gold-deleted code and why the taxonomy definition applies.
+- Ground every label in a short, verbatim excerpt from the qualifying model-patch change.
+- Category must be a fixed taxonomy name, `_none`, or `_other`. Never invent another category.
+- Rationale and evidence_snippet must both be non-empty strings.
+
+Return exactly one JSON object with exactly one `labels` field and no Markdown fence, prose, or additional fields:
+{{"labels":[{{"category":"taxonomy_name","confidence":0.0,"rationale":"how the model-patch change implements the classifier-proven Guard-and-Go relationship and matches the category","evidence_snippet":"short verbatim excerpt from the qualifying model-patch change"}}]}}

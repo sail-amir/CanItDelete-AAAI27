@@ -1,0 +1,32 @@
+{
+  "filtered_": {
+    "root_path": "/data/SWE-bench_Verified.filtered.jsonl"
+  },
+  "models": [
+    {
+      "model_name": "glm-4_6",
+      "root_path": "experiments/evaluation/verified/20250930_zai_glm4-6/",
+      "layout": "logs"
+    },
+    {
+      "model_name": "gpt5",
+      "root_path": "experiments/evaluation/verified/20250807_openhands_gpt5/",
+      "layout": "logs"
+    },
+    {
+      "model_name": "kimi_k2",
+      "root_path": "experiments/evaluation/verified/20250716_openhands_kimi_k2",
+      "layout": "logs"
+    },
+    {
+      "model_name": "opus-4_5",
+      "root_path": "experiments/evaluation/verified/20251127_openhands_claude-opus-4-5",
+      "layout": "logs"
+    },
+    {
+      "model_name": "SalesForce_Sage",
+      "root_path": "experiments/evaluation/verified/20251103_SalesforceAIResearch_SAGE_OpenHands",
+      "layout": "logs"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+You are a qualitative researcher performing open coding using grounded theory.
+
+Definition: A solution exhibits "guard-and-go" when it retains code deleted by the gold patch and introduces an early return, fallback, or bypass.
+
+You will be given a SWE-bench Verified evidence packet containing a problem statement, gold patch, model patch, and classifier evidence. Using only that artifact, identify distinct types of guard-and-go behavior present.
+
+Guard-and-go is the established parent category. Each open code must describe a more specific type of guard-and-go as a whole, not merely name the syntax or code-change mechanism used to implement it.
+
+For each open code:
+- describe an observable type of guard-and-go behavior;
+- explain how the retained code and the added early return, fallback, or bypass combine to form that type (software code change type is not the label, its just supporting info.);
+- distinguish the type from the concrete syntax used to implement it;
+- ground the code in quoted or precisely paraphrased evidence from the supplied artifact;
+- use a lowercase snake_case label name.
+
+General instructions:
+- Derive types only from observable evidence in the supplied artifact.
+- Do not use the parent definition itself as an open code.
+- Do not treat a code-change form alone as a type of guard-and-go.
+- Keep analytically distinct types separate.
+- Avoid codes that are synonyms or differ only by variable, file, line, repository, or other incident-specific detail.
+- Do not create codes solely for testing or debug artifacts, documentation, missing coverage, general incompleteness, or other unrelated patch characteristics.
+- Do not speculate about hidden developer intent.
+- Do not infer patch quality, correctness, or generality unless the supplied evidence directly establishes it.
+
+Return exactly one complete JSON object with no Markdown fence, commentary, or surrounding text. Every code must contain all four fields shown below. Use an empty codes array only when the artifact contains no supported guard-and-go type:
+{"codes":[{"label_name":"snake_case","rationale":"evidence-grounded explanation","evidence_snippet":"short excerpt","properties":{}}]}

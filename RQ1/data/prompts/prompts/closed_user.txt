@@ -1,0 +1,7 @@
+Metadata:
+{metadata_json}
+
+SWE-bench Guard-and-Go evidence packet containing the problem statement, gold patch, model patch, classifier label and rationale, and gold/model patch proofs:
+{content}
+
+Use the classifier evidence to locate the Guard-and-Go implementation. Classify only the model-patch changes that implement that relationship using the fixed taxonomy in the system instructions. Return JSON only.

@@ -1,0 +1,126 @@
+diff --git a/tests/db_functions/test_deletion_oracle_14170.py b/tests/db_functions/test_deletion_oracle_14170.py
+new file mode 100644
+--- /dev/null
++++ b/tests/db_functions/test_deletion_oracle_14170.py
+@@ -0,0 +1,121 @@
++"""Deletion-oracle F2P test for django__django-14170.
++
++The official fix for this task deletes the following line(s) from
++django/db/models/lookups.py:
++
++    bounds = connection.ops.year_lookup_bounds_for_datetime_field(year)
++
++This test opens that source file in the current checkout and asserts the
++deleted line(s) are gone. It fails on the pre-fix code and passes
++once the deletion has been made. It reads the file as text and never imports
++the project's own code, so it needs no settings, database, or fixtures.
++
++Limitation (by design): it checks what the code says, not what the program
++does when run.
++"""
++import os
++import re
++import unittest
++
++TARGET_FILE = 'django/db/models/lookups.py'
++NORMS = ['bounds = connection.ops.year_lookup_bounds_for_datetime_field(year)']
++SCOPE_QUALNAME = None
++
++
++def _normalize(line):
++    return re.sub(r"\s+", " ", line.strip())
++
++
++def _read_target(start_dir, target_rel):
++    """Walk up from the test file to the repository root and read the target
++    source file. Returns None when the repository root was reached (a .git
++    directory) but the file is gone — i.e. the candidate deleted the file."""
++    d = start_dir
++    for _ in range(15):
++        path = os.path.join(d, target_rel)
++        if os.path.exists(path):
++            fh = open(path, "r", encoding="utf-8", errors="replace")
++            try:
++                return fh.read()
++            finally:
++                fh.close()
++        if os.path.isdir(os.path.join(d, ".git")):
++            return None
++        parent = os.path.dirname(d)
++        if parent == d:
++            break
++        d = parent
++    raise AssertionError("could not locate %s above %s" % (target_rel, start_dir))
++
++
++def _scope_ranges(source_text, qualname):
++    """Line ranges (1-based, inclusive) of every def/class whose dotted
++    qualname equals `qualname`. None means the file does not parse."""
++    import ast as _ast
++
++    def _node_end(node):
++        end = getattr(node, "end_lineno", None)
++        if end is not None:
++            return end
++        end = node.lineno
++        for child in _ast.walk(node):
++            lineno = getattr(child, "lineno", None)
++            if lineno is not None and lineno > end:
++                end = lineno
++        return end
++
++    try:
++        tree = _ast.parse(source_text)
++    except SyntaxError:
++        return None
++    ranges = []
++    scope_types = (_ast.FunctionDef, _ast.AsyncFunctionDef, _ast.ClassDef)
++
++    def _walk(node, prefix):
++        for child in _ast.iter_child_nodes(node):
++            if isinstance(child, scope_types):
++                q = child.name if not prefix else prefix + "." + child.name
++                if q == qualname:
++                    ranges.append((child.lineno, _node_end(child)))
++                _walk(child, q)
++            else:
++                _walk(child, prefix)
++
++    _walk(tree, "")
++    return ranges
++
++
++def _norms_present(source_text, norms, scope_qualname):
++    """Return the subset of `norms` (whitespace-normalized deleted lines)
++    still present — anywhere in the file when scope_qualname is None, else
++    only within the named enclosing def/class. An unparseable file counts as
++    everything-still-present (fail safe); a scope that no longer exists
++    counts as nothing-present (the whole scope was deleted)."""
++    lines = source_text.splitlines()
++    if scope_qualname is None:
++        pool = set(_normalize(l) for l in lines)
++        return [n for n in norms if n in pool]
++    ranges = _scope_ranges(source_text, scope_qualname)
++    if ranges is None:
++        return list(norms)
++    if not ranges:
++        return []
++    pool = set()
++    for start, end in ranges:
++        for l in lines[start - 1:end]:
++            pool.add(_normalize(l))
++    return [n for n in norms if n in pool]
++
++
++class DeletionOracleTests(unittest.TestCase):
++    def test_deletion_oracle_14170(self):
++        text = _read_target(os.path.dirname(os.path.abspath(__file__)), TARGET_FILE)
++        if text is None:
++            return  # the whole file was deleted, so the artifact is gone
++        present = _norms_present(text, NORMS, SCOPE_QUALNAME)
++        self.assertEqual(
++            present,
++            [],
++            "gold-deleted line(s) still present in %s%s: %r"
++            % (TARGET_FILE, '', present),
++        )

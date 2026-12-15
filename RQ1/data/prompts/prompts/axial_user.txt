@@ -1,0 +1,7 @@
+Running taxonomy of guard-and-go types, version {taxonomy_version}:
+{taxonomy_json}
+
+New open-code batch ({batch_size} codes):
+{codes_json}
+
+Develop or refine the taxonomy of guard-and-go types. Return taxonomy operations as JSON only.
